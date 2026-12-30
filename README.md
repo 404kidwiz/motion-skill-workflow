@@ -1,6 +1,17 @@
-# Motion Skill Workflow
+<a name="motion-skill-workflow"></a>![Motion Skill Workflow — A flipbook traces a red ball’s bounce across successive frames.](assets/skill-cover.png)
 
-A **cross-tool Agent Skill installer** with a curated motion-design workflow, a read-only [audit map of 15 repositories](references/catalog.md), and optional skill Markdown with colocated MIT notices from LottieFiles and GSAP. It does not install video libraries, run upstream scripts, download models, upload media, or grant third-party instructions authority.
+**Motion Skill Workflow helps an agent choose how an interface should move and check the result, including reduced motion.**
+
+[macOS or Linux](#install-on-macos-or-linux) · [Windows](#windows-powershell) · [Catalog](references/catalog.md)
+
+<details>
+<summary><strong>Try a motion brief</strong></summary>
+
+Plan a transition from a search result to its detail view. Describe what stays in place, what moves and how the interaction should work with reduced motion. Use what the project already has.
+
+</details>
+
+The installer adds one original routing skill by default. The [reference map](references/catalog.md) covers 15 repositories. Optional LottieFiles and GSAP skill documents include their [MIT notices](THIRD_PARTY.md). The installer leaves video libraries, upstream scripts and model downloads alone. It leaves uploads and permission changes to you.
 
 ## Install on macOS or Linux
 
